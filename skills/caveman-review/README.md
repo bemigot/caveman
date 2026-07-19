@@ -1,6 +1,6 @@
 # caveman-review
 
-One-line PR comments. Location, problem, fix. No throat-clearing.
+One-line MR comments. Location, problem, fix. No throat-clearing.
 
 ## What it does
 
@@ -16,7 +16,7 @@ Output only — does not approve, request changes, or run linters.
 /caveman-review
 ```
 
-Also triggers on "review this PR", "code review", "review the diff".
+Also triggers on "review this MR", "code review", "review the diff".
 
 ## Example output
 

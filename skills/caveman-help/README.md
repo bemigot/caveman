@@ -25,7 +25,7 @@ Modes:
 
 Skills:
   /caveman-commit       terse Conventional Commits
-  /caveman-review       one-line PR comments
+  /caveman-review       one-line MR comments
   /caveman-stats        session token savings
 
 Deactivate:
